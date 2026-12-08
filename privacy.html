@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Horology Studio Publisher</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: #0c0d10;
+      color: #f3f4f6;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 24px 72px;
+    }
+    a { color: #d4af37; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 1.9rem; margin-bottom: 6px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; color: #f9fafb; }
+    .meta { color: #9ca3af; font-size: 0.9rem; margin-bottom: 28px; }
+    .card {
+      background: #15171d;
+      border: 1px solid #2a2e39;
+      border-radius: 14px;
+      padding: 28px;
+    }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p><a href="index.html">&larr; Back to Horology Studio Publisher</a></p>
+    <div class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 2026 · Application: Horology Studio Publisher</p>
+
+      <h2>1. Overview</h2>
+      <p>
+        Horology Studio Publisher ("we", "our", or "the Application") is a creator publishing utility
+        that enables authorized TikTok creators to prepare and publish Photo Mode carousels directly
+        to their own TikTok accounts using the official TikTok Login Kit and Content Posting API.
+      </p>
+
+      <h2>2. Information We Access</h2>
+      <p>When you connect your TikTok account via OAuth 2.0, the Application requests only the minimum scopes necessary:</p>
+      <ul>
+        <li><strong>Basic Profile Information (<code>user.info.basic</code>)</strong>: Open ID, avatar URL, nickname, and username used to display your connected account and verify creator settings.</li>
+        <li><strong>Content Publishing Permissions (<code>video.publish</code>, <code>video.upload</code>)</strong>: Used solely to initiate Photo Mode Direct Posts or Draft uploads explicitly configured by the account owner.</li>
+        <li><strong>OAuth Tokens</strong>: Access tokens and refresh tokens are stored strictly in encrypted repository secrets and are never shared with third parties.</li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>Authenticate your authorized TikTok session and refresh expiring OAuth tokens.</li>
+        <li>Query <code>/v2/post/publish/creator_info/query/</code> to verify privacy options and posting eligibility before publishing.</li>
+        <li>Deliver user-approved carousel images and captions to TikTok's Content Posting API.</li>
+      </ul>
+
+      <h2>4. Data Retention &amp; Deletion</h2>
+      <p>
+        We do not sell, rent, or trade user data. Temporary media assets staged for TikTok's
+        <code>PULL_FROM_URL</code> ingestion are overwritten on subsequent publishing runs. You may
+        revoke access at any time from your TikTok account's <em>Security &amp; Permissions &rarr; Manage app permissions</em>
+        settings, which immediately invalidates all stored OAuth tokens.
+      </p>
+
+      <h2>5. Security</h2>
+      <p>
+        All API communications use HTTPS/TLS encryption. Stored OAuth refresh tokens are encrypted at
+        rest using NaCl public-key cryptography in private CI/CD secrets management.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy inquiries or data deletion requests, please contact the application administrator
+        via the repository contact channel or email <strong>privacy@horologystudio.app</strong>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
